@@ -1,0 +1,6 @@
+whisper-env/
+audios/
+videos/
+.DS_Store
+__pycache__/
+*.pyc
