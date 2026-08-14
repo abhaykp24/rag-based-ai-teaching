@@ -1,0 +1,7 @@
+I'd be happy to help you with your Sigma Web Development course.
+
+So, I understand you're asking about HTML in general. We actually cover a similar topic in Video 3 of the course, which is titled "Basic Structure of an HTML Website".
+
+In that video, we dive into what makes up the inside of an HTML document. The instructor explains that it's the content of the HTML, and then shares some details on how an HTML document works.
+
+If you'd like to understand more about this topic or any related questions you might have, I recommend checking out Video 3. It should give you a good grasp of what goes into building a basic HTML website structure.

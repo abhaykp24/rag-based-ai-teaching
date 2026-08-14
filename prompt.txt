@@ -1,0 +1,6 @@
+I am teaching web development using sigma web development course.Here are the video subtitle chunks contating video title, video number, start time in seconds, end time in seconds and the text at that time:
+
+[{"title":"Basic Structure of an HTML Website","number":"3","start":195.94,"end":198.04,"text":" What is the inside of HTML?"},{"title":"Basic Structure of an HTML Website","number":"3","start":198.04,"end":199.34,"text":" It is the content of HTML."},{"title":"Basic Structure of an HTML Website","number":"3","start":340.14,"end":342.14,"text":" how the HTML document is."}]
+-------------------------------
+"what is html"
+User asked this question realted to the video chunks, you have to answer in a human way ( do not mention the above format, it's just for you)where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can answer only the qustions related tot the course.
